@@ -4,7 +4,10 @@ A simple raytracer build using C++ that I have been working on to learn more abo
 
 The eventual goal of this project is to be able to benchmark singlethread, multithread, and CUDA performance using a config file.
 
-## Current Stage of Development: Addition of Metallic Materials
+## Current Stage of Development
+Currently I am working on the addition of several different materials that possess varying degrees of difficutly in generating to allow for lots of choices in benchmarking. 
+
+After this, the goal is to create a parsing engine to allow users to feed their own config files to generate worlds, without having to interact with the code. 
 
 ## Most Recent Image produced:
  
