@@ -27,7 +27,9 @@ Due to the recursive method of generating a diffuse image, often dark areas are 
 
 ### Lambertian Distribution
 Using a Lambertian distribution to select the random reflection vector, we get slightly nicer behaving shadows
+
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/4abc2743-75c9-472d-a208-cb6005786a79" />
+
 
 
 ### Currently working on the rest...
