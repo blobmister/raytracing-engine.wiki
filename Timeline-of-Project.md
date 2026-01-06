@@ -31,11 +31,11 @@ Using a Lambertian distribution to select the random reflection vector, we get s
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/4abc2743-75c9-472d-a208-cb6005786a79" />
 
 ## Support for materials
-Now supproting different materials. Currently implementation for a lambertian material (which uses similar logic to the above diffuse images), and a metallic material exist. 
+Below shows implementations for a lambertian material (which uses similar logic to the above diffuse images), and a metallic material. 
 
-More interestingly, the metallic material uses a simple vector calculation based on the percieved position of reflected images being 'inside' the ball. 
+The metallic material uses a simple vector calculation based on the percieved position of reflected images being 'inside' the ball. 
 
-Further, the previous methodology of calculating the light loss from each reflection in the previous diffuse model has been replaced by a more universal attenuation parameter, which is set on a per material basis as its albedo value. This 'albedo' value is far more flexible, allowing for differing 'tints' on each material (which can be observed below).
+Further, the methodology of calculating the light loss from each reflection in the previous diffuse model has been replaced by a more universal attenuation parameter, which is set on a per material basis as its albedo value. This 'albedo' value is far more flexible, allowing for differing 'tints' on each material (which can be observed below).
  
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/372745c8-dbaa-4524-a550-a9b628f2e7c6" />
 
