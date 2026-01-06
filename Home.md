@@ -10,10 +10,10 @@ Currently I am working on the addition of several different materials that posse
 After this, the goal is to create a parsing engine to allow users to feed their own config files to generate worlds, without having to interact with the code. 
 
 ## Most Recent Image produced:
- 
-<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/79ead350-4010-4607-94ce-e7bad20d2208" />
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/ac9bfc97-1e08-4dd1-a819-94444716bd9f" />
 
-Gamma corrected sphere.
+ 
+A metallic surfaces, with a regular diffuse surface in between them. This is the first image produced after adding support for different materials. Currently only support for metalllic, and lambertian diffuse materials are implemented.
 
 
 You can view [timeline](https://github.com/blobmister/raytracing-engine/wiki/Timeline-of-Project) to see the complete evolution of my images.
