@@ -39,4 +39,10 @@ Further, the methodology of calculating the light loss from each reflection in t
  
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/372745c8-dbaa-4524-a550-a9b628f2e7c6" />
 
+### Metallic fuzzing
+Using a simple random vector on a "fuzz" radius we can add a fuzz to the metallic materials. The left ball has a fuzzing factor of 1, and the right ball has a fuzzing factor of 0.3.
+
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/13ca952f-1e88-48d6-ad6a-0eb0a3840eeb" />
+
+
 
