@@ -7,7 +7,9 @@ Since each pixel holds no dependancy with any other pixel in the scene, there is
 
 # CPU Multithreading
 
-The simplest change that can be done is simply by allocating different portions of the scene to different threads on the CPU. On a relatively simple scene, I observed approximately 7.5x speedup in render time, which can be seen below.
+The simplest change that can be done is simply by allocating different portions of the scene to different threads on the CPU. I used the very simple technique of equally dividing all the rows of pixels to be rendered into batches, equal to the number of threads available to the host machine. Each of these batches will then be rendered separately by each thread, and then all written to the ppm at the end of rendering.
+
+ On a relatively simple scene, I observed approximately 7.5x speedup in render time, which can be seen below.
 
 Running on Single Threaded Mode: 
 
@@ -22,6 +24,10 @@ The difference is even more substantial when running on a more complex render. T
 <img width="250" height="41" alt="image" src="https://github.com/user-attachments/assets/37495fb2-1dbe-43e2-bef3-cedadf017ebd" />
 
 Assuming that the rest of the image was going to render at a similar rate, it would've likely taken upwards of 15-20 hours for this to complete.
+
+While the above technique is very simple to implement it is not optimal. The render time will be bottlenecked by the most difficult to compute block. Suppose we render a scene with nothing but a glass ball in the center of the image. Now suppose that with multithreading mode on, this scene is broken up into four equally sized batches. The middle two batches, corrosponding to the rows that contain the glass ball will naturally be the most time consuming to run, and so will be the slowest to render. This technique will tend to give the hardest rows to a small number of threads, instead of equally distributing them to all the threads. This can be resolved quite easily by interleving the rows in each batch, instead of comprising each batch with a block of rows. 
+
+### Working on the rest...
 
 
 
