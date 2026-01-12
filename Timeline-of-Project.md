@@ -31,6 +31,8 @@ Using a Lambertian distribution to select the random reflection vector, we get s
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/4abc2743-75c9-472d-a208-cb6005786a79" />
 
 ## Support for materials
+### Metallic Materials
+
 Below shows implementations for a lambertian material (which uses similar logic to the above diffuse images), and a metallic material. 
 
 The metallic material uses a simple vector calculation based on the percieved position of reflected images being 'inside' the ball. 
@@ -39,10 +41,16 @@ Further, the methodology of calculating the light loss from each reflection in t
  
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/372745c8-dbaa-4524-a550-a9b628f2e7c6" />
 
-### Metallic fuzzing
+#### Metallic fuzzing
 Using a simple random vector on a "fuzz" radius we can add a fuzz to the metallic materials. The left ball has a fuzzing factor of 0.3, and the right ball has a fuzzing factor of 1.
 
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/13ca952f-1e88-48d6-ad6a-0eb0a3840eeb" />
 
+### Glassy Materials
+Through a few basic techniques, a relatively convincing glassy material is produced as seem below.
+ 
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/cbcb3cb8-a9af-44b6-8ac1-d86f1a5767cc" />
+
+The left ball possesses a refractive index if >1, and the right ball possess a refractive index of <1. This results in the right ball experiencing total internal reflection, resulting in a look more akin to an air bubble under water. The left ball does not have this behaviour.
 
 
