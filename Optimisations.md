@@ -21,7 +21,7 @@ The difference is even more substantial when running on a more complex render. T
 
 <img width="250" height="41" alt="image" src="https://github.com/user-attachments/assets/37495fb2-1dbe-43e2-bef3-cedadf017ebd" />
 
-Assuming that the rest of the image was going to compile at a similar rate, it would've likely taken upwards of 15-20 hours for this to complete.
+Assuming that the rest of the image was going to render at a similar rate, it would've likely taken upwards of 15-20 hours for this to complete.
 
 
 
