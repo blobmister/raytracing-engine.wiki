@@ -48,8 +48,8 @@ Using a simple random vector on a "fuzz" radius we can add a fuzz to the metalli
 
 ### Glassy Materials
 Through a few basic techniques, a relatively convincing glassy material is produced as seem below.
- 
-<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/cbcb3cb8-a9af-44b6-8ac1-d86f1a5767cc" />
+
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/a919a617-4340-4466-a51a-dcace2b2a0de" />
 
 The left ball possesses a refractive index if >1, and the right ball possess a refractive index of <1. This results in the right ball experiencing total internal reflection, resulting in a look more akin to an air bubble under water. The left ball does not have this behaviour.
 
