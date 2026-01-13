@@ -23,7 +23,7 @@ The difference is even more substantial when running on a more complex render. T
 
 <img width="250" height="41" alt="image" src="https://github.com/user-attachments/assets/37495fb2-1dbe-43e2-bef3-cedadf017ebd" />
 
-Assuming that the rest of the image was going to render at a similar rate, it would've likely taken upwards of 15-20 hours for this to complete. Running the same code with multithreading turned on, on a machine with 6 cores, yielded the below image in a much more tolerable 4 hours, nearly a 500-600% speedup compared to the single thread variant, as to be expected.
+Assuming that the rest of the image was going to render at a similar rate, it would've likely taken upwards of 15-20 hours for this to complete. Running the same code with multithreading turned on, on a machine with 6 cores, yielded the below image in a much more tolerable 4 hours, nearly a 4-5xspeedup compared to the single thread variant, not too far off of the expected 6x performance increase. One could theoretically get closer by implementing a smarter method of triggering loading bar updates over my overly simplistic polling method, or by even removing the loading bar entirely, which would free up much of the overhead, however I have chosen to keep it for the sake of simplicity, and decided to optimise in other areas instead.
 
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/90dd62ed-1173-49f1-b186-11c78db6dd9f" />
 
