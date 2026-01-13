@@ -54,3 +54,9 @@ Through a few basic techniques, a relatively convincing glassy material is produ
 The left ball possesses a refractive index if >1, and the right ball possess a refractive index of <1. This results in the right ball experiencing total internal reflection, resulting in a look more akin to an air bubble under water. The left ball does not have this behaviour.
 
 
+# Defocus Blur + Camera Angles
+
+Finally added the ability to move the camera around, change your FOV, and also used a simple sampling trick to mimick the depth of field observed in real cameras, caused by a physical aperature, allowing me to generate the below image,
+
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/7494e9b4-d8d5-4a46-a0a3-d026fda263b4" />
+
