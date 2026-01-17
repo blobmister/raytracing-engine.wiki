@@ -10,10 +10,8 @@ Currently I am working on the addition of several different materials that posse
 After this, the goal is to create a parsing engine to allow users to feed their own config files to generate worlds, without having to interact with the code. 
 
 ## Most Recent Image produced:
-<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/9e25a533-06f0-4786-a730-d4aa60fc5fb2" />
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/08d7fbe9-e25b-4f4a-9e5c-680160633e33" />
 
-
- 
-Left and right balls are a glassy materials, with the left one having a higher than 1 refractive index, and right one having a less than 1 refractive index. The middle ball is a simple lambertian material.
+Using exclusively multi threading on the CPU, render times are still in the hours for any high resolutin image.
 
 You can view [timeline](https://github.com/blobmister/raytracing-engine/wiki/Timeline-of-Project) to see the complete evolution of my images.
