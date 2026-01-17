@@ -12,6 +12,6 @@ After this, the goal is to create a parsing engine to allow users to feed their 
 ## Most Recent Image produced:
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/08d7fbe9-e25b-4f4a-9e5c-680160633e33" />
 
-Using exclusively multi threading on the CPU, render times are still in the hours for any high resolutin image.
+Using exclusively multi threading on the CPU, render times are still in the hours for any high resolution image.
 
 You can view [timeline](https://github.com/blobmister/raytracing-engine/wiki/Timeline-of-Project) to see the complete evolution of my images.
